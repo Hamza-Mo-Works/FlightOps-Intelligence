@@ -1,0 +1,17 @@
+command:
+  - streamlit
+  - run
+  - app.py
+  - --server.address=0.0.0.0
+  - --server.port=8000
+  - --server.headless=true
+
+env:
+  - name: FLIGHTOPS_WAREHOUSE_ID
+    valueFrom: flightops_sql
+  - name: FLIGHTOPS_MODEL_NAME
+    valueFrom: flightops_llm
+  - name: STREAMLIT_GATHER_USAGE_STATS
+    value: 'false'
+  - name: FLIGHTOPS_V2_RELEASE_RUN_ID
+    value: "46c7aaae57a1460e948780b9ee0a61a0"
